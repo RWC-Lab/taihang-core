@@ -1,8 +1,8 @@
 cmake_minimum_required(VERSION 3.21)
 
-project(taihang
+project(taihang_core
     VERSION 0.1.0
-    DESCRIPTION "Taihang Cryptography Library"
+    DESCRIPTION "Taihang Core Cryptography Library"
     LANGUAGES C CXX
 )
 

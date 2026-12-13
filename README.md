@@ -1,6 +1,6 @@
-# Taihang (太行)
+# Taihang Core (太行)
 
-Taihang is a high-performance C++20 cryptographic foundation library for
+Taihang Core is a high-performance C++20 cryptographic foundation library for
 research and protocol engineering. It provides elliptic-curve and finite-ring
 arithmetic, symmetric cryptographic primitives, serialization, network I/O,
 data structures, and selected parallel algorithms behind a consistent,
@@ -16,7 +16,7 @@ implementations and served as a productive research library; Taihang retains
 that experience while redesigning the core for clearer ownership, stronger
 composition, easier testing, and sustained development. Higher-level schemes
 and protocols that were previously mixed into Kunlun are developed separately
-in [taihang-protocols](https://github.com/RWC-Lab/taihang-protocols).
+in [taihang-primitives](https://github.com/RWC-Lab/taihang-primitives).
 
 > [!WARNING]
 > Taihang is research and engineering software. It has not been independently
@@ -58,8 +58,8 @@ The project family is organized into distinct layers:
 
 | Repository | Responsibility |
 | --- | --- |
-| **taihang** | Cryptographic primitives, algebra, utilities, networking, and foundational algorithms |
-| **taihang-protocols** | Public-key encryption, zero-knowledge proofs, oblivious transfer, OPRF, VOLE, OKVS, PSI, mqRPMT, and related protocols |
+| **taihang-core** | Cryptographic primitives, algebra, utilities, networking, and foundational algorithms |
+| **taihang-primitives** | Public-key encryption, zero-knowledge proofs, oblivious transfer, OPRF, VOLE, OKVS, PSI, mqRPMT, and related protocols |
 | **taihang-applications** | Application-level systems built from the core and protocol layers |
 | **Kunlun** | Original research codebase and historical reference implementation |
 
@@ -122,7 +122,7 @@ that made Kunlun difficult to extend safely.
 ## Repository Layout
 
 ```text
-taihang/
+taihang-core/
 ├── include/taihang/
 │   ├── algorithm/       # Foundational algorithms, including BSGS
 │   ├── common/          # Configuration and contract checks
@@ -218,7 +218,7 @@ int main() {
 For an in-tree CMake consumer:
 
 ```cmake
-add_subdirectory(path/to/taihang)
+add_subdirectory(path/to/taihang-core)
 target_link_libraries(my_target PRIVATE taihang::taihang)
 ```
 
@@ -275,15 +275,15 @@ the current project version, the following software citation can be used:
 ```bibtex
 @software{taihang_2026,
   author  = {Yu Chen},
-  title   = {Taihang: A C++ Cryptographic Foundation Library},
+  title   = {Taihang Core: A C++ Cryptographic Foundation Library},
   year    = {2026},
   version = {0.1.0},
-  url     = {https://github.com/RWC-Lab/taihang}
+  url     = {https://github.com/RWC-Lab/taihang-core}
 }
 ```
 
 Questions, bug reports, and design discussions are welcome through the
-[GitHub issue tracker](https://github.com/RWC-Lab/taihang/issues).
+[GitHub issue tracker](https://github.com/RWC-Lab/taihang-core/issues).
 
 ## License
 
