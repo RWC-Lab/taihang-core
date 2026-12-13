@@ -59,7 +59,8 @@ The project family is organized into distinct layers:
 | Repository | Responsibility |
 | --- | --- |
 | **taihang-core** | Cryptographic primitives, algebra, utilities, networking, and foundational algorithms |
-| **taihang-primitives** | Public-key encryption, zero-knowledge proofs, oblivious transfer, OPRF, VOLE, OKVS, PSI, mqRPMT, and related protocols |
+| **taihang-primitives** | Public-key encryption, zero-knowledge proofs, oblivious transfer, OPRF, VOLE, OKVS, and related reusable constructions |
+| **taihang-pso** | Private set operations; current implementations are two-party, with multiparty support planned |
 | **taihang-applications** | Application-level systems built from the core and protocol layers |
 | **Kunlun** | Original research codebase and historical reference implementation |
 
