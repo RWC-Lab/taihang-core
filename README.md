@@ -61,7 +61,7 @@ The project family is organized into distinct layers:
 | **taihang-core** | Cryptographic primitives, algebra, utilities, networking, and foundational algorithms |
 | **taihang-primitives** | Public-key encryption, zero-knowledge proofs, oblivious transfer, OPRF, VOLE, OKVS, and related reusable constructions |
 | **taihang-pso** | Private set operations; current implementations are two-party, with multiparty support planned |
-| **taihang-applications** | Application-level systems built from the core and protocol layers |
+| **taihang-cryptocurrencies** | Cryptocurrency constructions; PGC is implemented and anonymous PGC is planned |
 | **Kunlun** | Original research codebase and historical reference implementation |
 
 ### Improvements over Kunlun
